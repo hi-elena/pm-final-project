@@ -2,7 +2,7 @@
 
 ## Responses
 - **Role, who are you solving for? (the specific user segment or profile):** A passionate film enthusiast who values cinematic quality, originality and discovering hidden gems beyond mainstream recommendations.
-- **Goal, what is this user ultimately trying to achieve?:** To effortlessly discover exceptional, personally relevant films through trusted, thoughtful curation.
+- **Goal, what is this user ultimately trying to achieve?:** To quickly find a film worth watching that feels personally relevant, without having to search for it.
 - **Friction, the main barrier (moment of misery) stopping them from succeeding:** Marcus opens StreamLine hoping to discover something new but finds repetitive franchise recommendations based on a single viewing choice, leaving him feeling misunderstood and wishing for the human-curated discoveries he once enjoyed.
 - **External tools, the outside platforms or tools the user is forced to use:** Important distinction: Marcus's interview confirms his frustration with recommendations and preference for human curation, but does not explicitly describe which external tools he uses. The following is a plausible workaround journey, informed by the wider user research.
 - **The process, the 3 to 5 manual steps the user takes to get the job done:** Step-by-step workaround journey
